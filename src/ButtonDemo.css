@@ -1,0 +1,42 @@
+.button-demo {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.button-demo h2 {
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.demo-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.demo-section h3 {
+  color: #555;
+  margin-bottom: 16px;
+  font-size: 18px;
+  border-bottom: 2px solid #4a90e2;
+  padding-bottom: 8px;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.demo-note {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
